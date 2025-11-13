@@ -58,27 +58,27 @@ Use these labels to categorize and track issues effectively.
 ## Workflow Example
 
 **1. New Issue Created**
-\`\`\`
+```
 Labels: enhancement, priority: medium
-\`\`\`
+```
 
 **2. Work Begins**
-\`\`\`
+```
 Labels: enhancement, priority: medium, status: in-progress
-\`\`\`
+```
 
 **3. Blocked**
-\`\`\`
+```
 Labels: enhancement, priority: medium, status: blocked
 Comment: Explain what's blocking progress
-\`\`\`
+```
 
 **4. Ready for Review**
-\`\`\`
+```
 Labels: enhancement, priority: medium, status: needs-review
-\`\`\`
+```
 
 **5. Completed**
-\`\`\`
+```
 Close issue with comment linking to merged PR
-\`\`\`
+```
