@@ -2,7 +2,7 @@
 
 ## Project Structure
 
-\`\`\`
+```
 ttt/
 ├── index.html          # Main HTML file
 ├── styles/             # CSS files
@@ -13,7 +13,7 @@ ttt/
 │   └── ui.js           # UI interaction handlers
 ├── assets/             # Images, icons, etc.
 └── README.md           # Project documentation
-\`\`\`
+```
 
 ## Core Components
 
